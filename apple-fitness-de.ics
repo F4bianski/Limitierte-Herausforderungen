@@ -6,12 +6,183 @@ METHOD:PUBLISH
 X-WR-CALNAME:Apple Fitness – limitierte Herausforderungen (Deutschland)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:6c020b0c-4eef-5cc8-8c66-2a2e666325d9
-DTSTAMP:20261227T164054Z
+UID:provisional-0-20270101@apple-fitness-de
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270201
-SUMMARY:Neujahrs-Herausforderung 2027
-DESCRIPTION:Im Januar 2027 sieben Tage in Folge alle drei Aktivitätsringe schließen. Quelle: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html\nQuelle: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
+SUMMARY:Neujahrs-Herausforderung (2027)
+DESCRIPTION:Im Januar sieben Tage in Folge alle drei Aktivitätsringe schließen. Quelle/Archiv: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
 URL:https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-1-20270214@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:VORLÄUFIG · Heart Month Challenge (2027)
+DESCRIPTION:Vermutete Aufgabe: am Valentinstag den Trainingsring schließen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
+URL:https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-2-20270422@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:VORLÄUFIG · Earth Day Challenge (2027)
+DESCRIPTION:Vermutete Aufgabe: mindestens 30 Minuten Workout aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+URL:https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-3-20270424@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:VORLÄUFIG · Close Your Rings Day (2027)
+DESCRIPTION:Mögliche Sonderaktion zum Schließen der Aktivitätsringe\; Datum aus dem Archiv übernommen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-4-20270429@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:VORLÄUFIG · International Dance Day (2027)
+DESCRIPTION:Vermutete Aufgabe: mindestens 20 Minuten Tanz-Workout aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+URL:https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-5-20270602@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:VORLÄUFIG · Global Running Day (2027)
+DESCRIPTION:Vermutete Aufgabe: mindestens 5 km Lauftraining aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macrumors.com/2026/05/26/apple-watch-activity-award-running-day/
+URL:https://www.macrumors.com/2026/05/26/apple-watch-activity-award-running-day/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-6-20270621@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:VORLÄUFIG · International Day of Yoga (2027)
+DESCRIPTION:Vermutete Aufgabe: mindestens 10 Minuten Yoga-Workout aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macrumors.com/2026/06/16/apple-watch-challenge-yoga-day-2026/
+URL:https://www.macrumors.com/2026/06/16/apple-watch-challenge-yoga-day-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-7-20270822@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:VORLÄUFIG · National Parks Challenge (2027)
+DESCRIPTION:Vermutete Aufgabe: mindestens 20 Minuten Gehen\, Laufen\, Wandern oder Rollstuhltraining. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-8-20271010@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:VORLÄUFIG · World Mental Health Day (2027)
+DESCRIPTION:Vermutete Achtsamkeits-/Meditationsaufgabe\; Dauer kann jährlich variieren. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-9-20271221@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:VORLÄUFIG · World Meditation Day (2027)
+DESCRIPTION:Vermutete Aufgabe: mindestens 5 Achtsamkeitsminuten aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
+URL:https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-10-20280101@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280201
+SUMMARY:VORLÄUFIG · Neujahrs-Herausforderung (2028)
+DESCRIPTION:Im Januar sieben Tage in Folge alle drei Aktivitätsringe schließen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
+URL:https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-11-20280214@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+SUMMARY:VORLÄUFIG · Heart Month Challenge (2028)
+DESCRIPTION:Vermutete Aufgabe: am Valentinstag den Trainingsring schließen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
+URL:https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-12-20280422@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+SUMMARY:VORLÄUFIG · Earth Day Challenge (2028)
+DESCRIPTION:Vermutete Aufgabe: mindestens 30 Minuten Workout aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+URL:https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-13-20280424@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280425
+SUMMARY:VORLÄUFIG · Close Your Rings Day (2028)
+DESCRIPTION:Mögliche Sonderaktion zum Schließen der Aktivitätsringe\; Datum aus dem Archiv übernommen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-14-20280429@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280429
+DTEND;VALUE=DATE:20280430
+SUMMARY:VORLÄUFIG · International Dance Day (2028)
+DESCRIPTION:Vermutete Aufgabe: mindestens 20 Minuten Tanz-Workout aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+URL:https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-15-20280607@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+SUMMARY:VORLÄUFIG · Global Running Day (2028)
+DESCRIPTION:Vermutete Aufgabe: mindestens 5 km Lauftraining aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macrumors.com/2026/05/26/apple-watch-activity-award-running-day/
+URL:https://www.macrumors.com/2026/05/26/apple-watch-activity-award-running-day/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-16-20280621@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:VORLÄUFIG · International Day of Yoga (2028)
+DESCRIPTION:Vermutete Aufgabe: mindestens 10 Minuten Yoga-Workout aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macrumors.com/2026/06/16/apple-watch-challenge-yoga-day-2026/
+URL:https://www.macrumors.com/2026/06/16/apple-watch-challenge-yoga-day-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-17-20280827@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20280827
+DTEND;VALUE=DATE:20280828
+SUMMARY:VORLÄUFIG · National Parks Challenge (2028)
+DESCRIPTION:Vermutete Aufgabe: mindestens 20 Minuten Gehen\, Laufen\, Wandern oder Rollstuhltraining. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-18-20281010@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20281010
+DTEND;VALUE=DATE:20281011
+SUMMARY:VORLÄUFIG · World Mental Health Day (2028)
+DESCRIPTION:Vermutete Achtsamkeits-/Meditationsaufgabe\; Dauer kann jährlich variieren. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provisional-19-20281221@apple-fitness-de
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20281221
+DTEND;VALUE=DATE:20281222
+SUMMARY:VORLÄUFIG · World Meditation Day (2028)
+DESCRIPTION:Vermutete Aufgabe: mindestens 5 Achtsamkeitsminuten aufzeichnen. Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt. Quelle/Archiv: https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
+URL:https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
 END:VEVENT
 END:VCALENDAR
