@@ -15,7 +15,7 @@ import uuid
 
 FEED_URL = "https://www.apple.com/de/newsroom/rss-feed.rss"
 OUT = "apple-fitness-de.ics"
-INCLUDE = re.compile(r"limitierte[nr]?\\s+(?:sonder)?auszeichnung|limited[- ]edition", re.I)
+INCLUDE = re.compile(r"limitierte[nr]?\s+(?:sonder)?auszeichnung|limited[- ]edition", re.I)
 EXCLUDE = re.compile(r"global|international|weltweit|worldwide|around the world", re.I)
 MONTHS = {
     "januar": 1, "februar": 2, "märz": 3, "april": 4, "mai": 5, "juni": 6,
