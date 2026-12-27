@@ -1,6 +1,8 @@
 name: Update Apple Fitness Germany calendar
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "17 6 * * 1"
   workflow_dispatch:
