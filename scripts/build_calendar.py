@@ -25,7 +25,7 @@ MONTHS = {
 }
 
 def clean(s):
-    return re.sub(r"\\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 def ical_escape(s):
     return str(s).replace("\\", "\\\\").replace("\n", "\\n").replace(",", "\\,").replace(";", "\\;")
@@ -56,7 +56,7 @@ def main():
             continue
         text = (title + " " + desc).lower()
         # A month must be named explicitly in Apple's German-language announcement.
-        month = next((n for n in MONTHS if re.search(r"\\b" + re.escape(n) + r"\\b", text)), None)
+        month = next((n for n in MONTHS if re.search(r"\b" + re.escape(n) + r"\b", text)), None)
         if not month:
             continue
         year = published.year
