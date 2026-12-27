@@ -7,7 +7,7 @@ X-WR-CALNAME:Apple Fitness – limitierte Herausforderungen (Deutschland)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:f762a04f-1cf6-5867-a4aa-b2110213bc97
-DTSTAMP:20261227T164438Z
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270201
 SUMMARY:Neujahrs-Herausforderung (2027)
@@ -15,8 +15,8 @@ DESCRIPTION:Im Januar sieben Tage in Folge alle drei Aktivitätsringe schließen
 URL:https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ff0871ae-31f5-5b7f-8570-98bc5cbbc3f7
-DTSTAMP:20261227T164438Z
+UID:a7d7fe05-81c5-5bf5-9d59-93fd7bed5aca
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Heart Month Challenge (2027)
@@ -24,8 +24,8 @@ DESCRIPTION:Vermutete Aufgabe: am Valentinstag den Trainingsring schließen. Ter
 URL:https://www.macworld.com/article/231140/how-to-get-all-of-the-apple-watch-activity-challenge-badges.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ad09f168-0476-56e6-9dcc-481d5381397c
-DTSTAMP:20261227T164438Z
+UID:6c8861cb-5f1f-5062-940f-da2ae190ca29
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Earth Day Challenge (2027)
@@ -33,8 +33,8 @@ DESCRIPTION:Vermutete Aufgabe: mindestens 30 Minuten Workout aufzeichnen. Termin
 URL:https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
 END:VEVENT
 BEGIN:VEVENT
-UID:bafa2517-d51a-580c-84cf-6c358ef86f8f
-DTSTAMP:20261227T164438Z
+UID:bc937ca5-c9d6-585f-b55d-6422970ac921
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Close Your Rings Day (2027)
@@ -42,8 +42,8 @@ DESCRIPTION:Mögliche Sonderaktion zum Schließen der Aktivitätsringe\; Datum a
 URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
 END:VEVENT
 BEGIN:VEVENT
-UID:120ac5cc-71fb-5900-9553-66fdcb3172a2
-DTSTAMP:20261227T164438Z
+UID:cc7f162f-a5a5-5772-af20-04d5a261288f
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:International Dance Day (2027)
@@ -51,8 +51,8 @@ DESCRIPTION:Vermutete Aufgabe: mindestens 20 Minuten Tanz-Workout aufzeichnen. T
 URL:https://www.macerkopf.de/2026/04/15/apple-kuendigt-zwei-apple-watch-challenges-fuer-diesen-monat-angekuendigt/
 END:VEVENT
 BEGIN:VEVENT
-UID:718407ef-fc4c-59e3-b68d-75b4faeb4b54
-DTSTAMP:20261227T164438Z
+UID:02d449a6-4148-5db5-91ab-1d2d49c483f4
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Global Running Day (2027)
@@ -60,8 +60,8 @@ DESCRIPTION:Vermutete Aufgabe: mindestens 5 km Lauftraining aufzeichnen. Termin 
 URL:https://www.macrumors.com/2026/05/26/apple-watch-activity-award-running-day/
 END:VEVENT
 BEGIN:VEVENT
-UID:6f82ae9a-c8d4-51fb-a2a4-077195d7ed4d
-DTSTAMP:20261227T164438Z
+UID:99481ae8-8984-5b84-97cf-5b0045659893
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:International Day of Yoga (2027)
@@ -69,8 +69,8 @@ DESCRIPTION:Vermutete Aufgabe: mindestens 10 Minuten Yoga-Workout aufzeichnen. T
 URL:https://www.macrumors.com/2026/06/16/apple-watch-challenge-yoga-day-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:6f77e91a-482a-5794-af5a-b0308f468e50
-DTSTAMP:20261227T164438Z
+UID:5168e166-7b8a-5d3a-9efa-ffd023881aa0
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:National Parks Challenge (2027)
@@ -78,8 +78,8 @@ DESCRIPTION:Vermutete Aufgabe: mindestens 20 Minuten Gehen\, Laufen\, Wandern od
 URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0e30bcbe-ea85-59ba-af91-9aba10e2baaf
-DTSTAMP:20261227T164438Z
+UID:7108dc36-cc5b-5db1-9bd3-4e31ec403ecc
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:World Mental Health Day (2027)
@@ -87,8 +87,8 @@ DESCRIPTION:Vermutete Achtsamkeits-/Meditationsaufgabe\; Dauer kann jährlich va
 URL:https://www.macwelt.de/article/975548/apple-watch-so-erhalten-sie-alle-aktivitaetsauszeichnungen.html
 END:VEVENT
 BEGIN:VEVENT
-UID:f8fc6adf-c6ac-531e-b3ab-409bfb50ab33
-DTSTAMP:20261227T164438Z
+UID:73762323-5336-5246-bf7d-3fb7d5eef4db
+DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:World Meditation Day (2027)
