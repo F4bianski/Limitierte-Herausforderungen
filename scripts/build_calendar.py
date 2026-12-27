@@ -47,11 +47,9 @@ def recurring_candidates(year):
                        datetime.combine(end, datetime.min.time()),
                        title, note + " Quelle/Archiv: " + source, source))
     if year == 2027:
-        add("Neujahrs-Herausforderung", date(year,1,1), date(year,2,1),
-            "Im Januar sieben Tage in Folge alle drei Aktivitätsringe schließen.", False)
-    elif year > 2027:
-        add("Neujahrs-Herausforderung", date(year,1,1), date(year,2,1),
-            "Historisch jährlich wiederkehrend: im Januar sieben Tage in Folge alle drei Aktivitätsringe schließen.")
+        add("Neujahrs-Herausforderung", date(year,1,1), date(year,1,8),
+        "Sieben Tage lang (1. bis 7. Januar) alle drei Aktivitätsringe schließen." if year == 2027 else
+        "Historisch wiederkehrende Herausforderung: sieben Tage lang (1. bis 7. Januar) alle drei Aktivitätsringe schließen.")
     add("Heart Month Challenge", date(year,2,14), date(year,2,15),
         "Vermutete Aufgabe: am Valentinstag den Trainingsring schließen.")
     add("Earth Day Challenge", date(year,4,22), date(year,4,23),
