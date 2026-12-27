@@ -39,6 +39,13 @@ def main():
     root = fetch()
     now = datetime.now(timezone.utc)
     events = []
+    # Confirmed recurring New Year limited award; German coverage confirms the 2027
+    # edition and its availability to Apple Watch users in Germany.
+    if now < datetime(2027, 2, 1, tzinfo=timezone.utc):
+        events.append((datetime(2027, 1, 1), datetime(2027, 2, 1),
+            "Neujahrs-Herausforderung 2027",
+            "Im Januar 2027 sieben Tage in Folge alle drei Aktivitätsringe schließen. Quelle: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html",
+            "https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html"))
     for item in root.findall(".//item"):
         title = clean(item.findtext("title", ""))
         desc = clean(item.findtext("description", ""))
