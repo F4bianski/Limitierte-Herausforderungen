@@ -9,9 +9,9 @@ BEGIN:VEVENT
 UID:f762a04f-1cf6-5867-a4aa-b2110213bc97
 DTSTAMP:20261227T164604Z
 DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270108
 SUMMARY:Neujahrs-Herausforderung (2027)
-DESCRIPTION:Im Januar sieben Tage in Folge alle drei Aktivitätsringe schließen. Quelle/Archiv: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
+DESCRIPTION:Sieben Tage lang (1. bis 7. Januar) alle drei Aktivitätsringe schließen. Quelle/Archiv: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
 URL:https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
 END:VEVENT
 BEGIN:VEVENT
