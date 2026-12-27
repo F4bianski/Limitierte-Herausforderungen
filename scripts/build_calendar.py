@@ -39,7 +39,7 @@ def recurring_candidates(year):
     events = []
     def add(name, start, end, requirement, provisional=True):
         source = SOURCES[name]
-        title = ("VORLÄUFIG · " if provisional else "") + name + f" ({year})"
+        title = name + f" ({year})"
         note = requirement
         if provisional:
             note += " Termin und Verfügbarkeit in Deutschland für dieses Jahr noch nicht offiziell bestätigt."
