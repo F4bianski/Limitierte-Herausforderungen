@@ -5,4 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Apple Fitness – limitierte Herausforderungen (Deutschland)
 X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:apple-ring-in-new-year-2027-de@apple-fitness-calendar
+DTSTAMP:20261227T164000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Neujahrs-Herausforderung 2027
+DESCRIPTION:Im Januar 2027 sieben Tage in Folge alle drei Aktivitätsringe schließen. Quelle: https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
+URL:https://www.maclife.de/news/apple-watch-neujahrs-challenge-2027-angekuendigt-100128057.html
+END:VEVENT
 END:VCALENDAR
